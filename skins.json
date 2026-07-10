@@ -1,0 +1,112 @@
+{
+  "skins": [
+    {
+      "id": "skin-001",
+      "heroId": "chou",
+      "heroName": "Chou",
+      "skinName": "Dragon's Wrath",
+      "category": "legendary",
+      "expectedRelease": "2026-08-15",
+      "description": "Chou ascends as the Dragon Emperor, wielding ancient celestial power."
+    },
+    {
+      "id": "skin-002",
+      "heroId": "kagura",
+      "heroName": "Kagura",
+      "skinName": "Celestial Maiden",
+      "category": "legendary",
+      "expectedRelease": "2026-08-22",
+      "description": "Kagura transforms into a celestial being with ethereal umbrella magic."
+    },
+    {
+      "id": "skin-003",
+      "heroId": "granger",
+      "heroName": "Granger",
+      "skinName": "Void Reaper",
+      "category": "epic",
+      "expectedRelease": "2026-09-01",
+      "description": "Granger emerges from the void with dark energy-infused weapons."
+    },
+    {
+      "id": "skin-004",
+      "heroId": "beatrix",
+      "heroName": "Beatrix",
+      "skinName": "Neon Cyberpunk",
+      "category": "epic",
+      "expectedRelease": "2026-09-10",
+      "description": "Beatrix enters the cyberpunk era with holographic weapon systems."
+    },
+    {
+      "id": "skin-005",
+      "heroId": "lolita",
+      "heroName": "Lolita",
+      "skinName": "Star Guardian",
+      "category": "elite",
+      "expectedRelease": "2026-09-15",
+      "description": "Lolita becomes a cosmic guardian protecting the galaxy."
+    },
+    {
+      "id": "skin-006",
+      "heroId": "ling",
+      "heroName": "Ling",
+      "skinName": "Shadow Ronin",
+      "category": "epic",
+      "expectedRelease": "2026-09-20",
+      "description": "Ling embraces the way of the shadow ronin with phantom blades."
+    },
+    {
+      "id": "skin-007",
+      "heroId": "wanwan",
+      "heroName": "Wanwan",
+      "skinName": "Phoenix Dancer",
+      "category": "legendary",
+      "expectedRelease": "2026-10-01",
+      "description": "Wanwan dances with the power of the immortal phoenix."
+    },
+    {
+      "id": "skin-008",
+      "heroId": "paquito",
+      "heroName": "Paquito",
+      "skinName": "Golden Champion",
+      "category": "special",
+      "expectedRelease": "2026-10-05",
+      "description": "Paquito becomes the undisputed golden champion of the arena."
+    },
+    {
+      "id": "skin-009",
+      "heroId": "esmeralda",
+      "heroName": "Esmeralda",
+      "skinName": "Astral Sorceress",
+      "category": "epic",
+      "expectedRelease": "2026-10-12",
+      "description": "Esmeralda channels the power of the stars as an astral sorceress."
+    },
+    {
+      "id": "skin-010",
+      "heroId": "khufra",
+      "heroName": "Khufra",
+      "skinName": "Ancient Pharaoh",
+      "category": "elite",
+      "expectedRelease": "2026-10-18",
+      "description": "Khufra returns as the all-powerful ancient pharaoh of the sands."
+    },
+    {
+      "id": "skin-011",
+      "heroId": "joy",
+      "heroName": "Joy",
+      "skinName": "Carnival Spirit",
+      "category": "special",
+      "expectedRelease": "2026-10-25",
+      "description": "Joy brings the carnival spirit with festive light and color."
+    },
+    {
+      "id": "skin-012",
+      "heroId": "zhuxin",
+      "heroName": "Zhuxin",
+      "skinName": "Ethereal Weaver",
+      "category": "epic",
+      "expectedRelease": "2026-11-01",
+      "description": "Zhuxin weaves ethereal threads of magic across the battlefield."
+    }
+  ]
+}

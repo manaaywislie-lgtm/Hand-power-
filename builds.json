@@ -1,0 +1,164 @@
+{
+  "builds": {
+    "fanny": {
+      "role": "jungle",
+      "emblem": "Assassin",
+      "battleSpell": "Retribution",
+      "items": ["Raptor Machete", "Bloodlust Axe", "Blade of Despair", "Endless Battle", "Malefic Roar", "Immortality"],
+      "combo": "Use cables to approach, Skill 2 for damage, Skill 1 to finish. Maintain energy with cables.",
+      "tips": "Always keep cables attached to walls. Use retribution on jungle creeps for sustain."
+    },
+    "chou": {
+      "role": "exp",
+      "emblem": "Fighter",
+      "battleSpell": "Flicker",
+      "items": ["Warrior Boots", "Bloodlust Axe", "Blade of Despair", "Endless Battle", "Immortality", "Malefic Roar"],
+      "combo": "Skill 1 x2 to engage, Skill 2 for knock-up, Ultimate to kick enemy into your team.",
+      "tips": "Use Flicker + Ultimate for surprise plays. Save Skill 2 for CC immunity."
+    },
+    "granger": {
+      "role": "jungle",
+      "emblem": "Assassin",
+      "battleSpell": "Retribution",
+      "items": ["Raptor Machete", "Berserker's Fury", "Blade of Despair", "Windtalker", "Malefic Roar", "Immortality"],
+      "combo": "Skill 1 for poke, Skill 2 for reposition, Ultimate for finishing low HP targets.",
+      "tips": "Position safely in teamfights. Your ultimate has long range - use it to snipe."
+    },
+    "beatrix": {
+      "role": "gold",
+      "emblem": "Marksman",
+      "battleSpell": "Flicker",
+      "items": ["Swift Boots", "Berserker's Fury", "Blade of Despair", "Windtalker", "Malefic Roar", "Immortality"],
+      "combo": "Switch between Bennett (close) and Wesker (long range) based on situation. Use Nibiru for AOE.",
+      "tips": "Master all 4 weapons. Wesker for poke, Bennett for burst, Nibiru for teamfight."
+    },
+    "kagura": {
+      "role": "mid",
+      "emblem": "Mage",
+      "battleSpell": "Flicker",
+      "items": ["Arcane Boots", "Lightning Truncheon", "Holy Crystal", "Divine Glaive", "Fleeting Time", "Immortality"],
+      "combo": "Throw umbrella with Skill 1, use Skill 2 for CC, recall umbrella for burst. Ultimate for AOE.",
+      "tips": "Keep umbrella positioned for escape. Use Flicker + Ultimate for wombo combos."
+    },
+    "lolita": {
+      "role": "roam",
+      "emblem": "Tank",
+      "battleSpell": "Flameshot",
+      "items": ["Tough Boots", "Cursed Helmet", "Athena's Shield", "Immortality", "Dominance Ice", "Antique Cuirass"],
+      "combo": "Use Skill 2 shield to block projectiles. Skill 1 for stun. Ultimate for AOE CC.",
+      "tips": "Time your shield to block enemy ultimates. Use Flameshot to disengage or secure kills."
+    },
+    "khufra": {
+      "role": "roam",
+      "emblem": "Tank",
+      "battleSpell": "Flameshot",
+      "items": ["Tough Boots", "Cursed Helmet", "Athena's Shield", "Immortality", "Dominance Ice", "Antique Cuirass"],
+      "combo": "Skill 2 to engage and knock up, Skill 1 for displacement, Ultimate to trap enemies.",
+      "tips": "Use Skill 2 to counter dash heroes like Fanny and Chou. Ultimate can trap multiple enemies."
+    },
+    "esmeralda": {
+      "role": "exp",
+      "emblem": "Mage",
+      "battleSpell": "Vengeance",
+      "items": ["Arcane Boots", "Clock of Destiny", "Lightning Truncheon", "Holy Crystal", "Divine Glaive", "Immortality"],
+      "combo": "Use Skill 1 to shield and deal damage. Skill 2 for CC. Ultimate for AOE and shield.",
+      "tips": "Build Clock of Destiny early for HP and mana. Your shield scales with magic power."
+    },
+    "wanwan": {
+      "role": "gold",
+      "emblem": "Marksman",
+      "battleSpell": "Flicker",
+      "items": ["Swift Boots", "Windtalker", "Berserker's Fury", "Blade of Despair", "Malefic Roar", "Immortality"],
+      "combo": "Auto attack to proc passive on all weak points, then use ultimate for true damage.",
+      "tips": "Focus on hitting all weak points before using ultimate. Position safely - you have no escape."
+    },
+    "ling": {
+      "role": "jungle",
+      "emblem": "Assassin",
+      "battleSpell": "Retribution",
+      "items": ["Raptor Machete", "Blade of Despair", "Endless Battle", "Berserker's Fury", "Malefic Roar", "Immortality"],
+      "combo": "Use walls to approach, Skill 1 for damage, Skill 2 for finisher. Ultimate for AOE.",
+      "tips": "Manage your Lightness Points. Use walls to escape after assassinating targets."
+    },
+    "lancelot": {
+      "role": "jungle",
+      "emblem": "Assassin",
+      "battleSpell": "Retribution",
+      "items": ["Raptor Machete", "Blade of Despair", "Endless Battle", "Berserker's Fury", "Malefic Roar", "Immortality"],
+      "combo": "Skill 1 dash in, Skill 2 for damage, Skill 1 dash out. Ultimate for finishing.",
+      "tips": "Use Skill 1 to poke and escape. Your ultimate deals more damage to isolated targets."
+    },
+    "selena": {
+      "role": "jungle",
+      "emblem": "Assassin",
+      "battleSpell": "Retribution",
+      "items": ["Raptor Machete", "Lightning Truncheon", "Holy Crystal", "Divine Glaive", "Clock of Destiny", "Immortality"],
+      "combo": "Land arrow stun, dash in with Abyssal form, use all skills, transform back.",
+      "tips": "Practice arrow accuracy. Place traps in bushes for vision and extra damage."
+    },
+    "paquito": {
+      "role": "exp",
+      "emblem": "Fighter",
+      "battleSpell": "Flicker",
+      "items": ["Warrior Boots", "Bloodlust Axe", "Blade of Despair", "Endless Battle", "Immortality", "Malefic Roar"],
+      "combo": "Build stacks with Skill 1, use enhanced Skill 2 for knock-up, Ultimate for burst.",
+      "tips": "Stack your passive before engaging. Use Flicker + Ultimate for surprise combos."
+    },
+    "yu-zhong": {
+      "role": "exp",
+      "emblem": "Fighter",
+      "battleSpell": "Vengeance",
+      "items": ["Warrior Boots", "Bloodlust Axe", "Blade of Despair", "Endless Battle", "Immortality", "Malefic Roar"],
+      "combo": "Skill 1 for poke and heal, Skill 2 for engage, Ultimate for AOE and knock-up.",
+      "tips": "Use Skill 1 to sustain in lane. Your ultimate is great for teamfight initiation."
+    },
+    "diggie": {
+      "role": "roam",
+      "emblem": "Support",
+      "battleSpell": "Flameshot",
+      "items": ["Tough Boots", "Fleeting Time", "Athena's Shield", "Immortality", "Dominance Ice", "Cursed Helmet"],
+      "combo": "Use Skill 1 for poke and vision. Skill 2 for CC. Ultimate to save allies from CC.",
+      "tips": "Time your ultimate for enemy CC skills. Use egg form to scout and delay enemies."
+    },
+    "angela": {
+      "role": "roam",
+      "emblem": "Support",
+      "battleSpell": "Flameshot",
+      "items": ["Arcane Boots", "Fleeting Time", "Lightning Truncheon", "Holy Crystal", "Immortality", "Divine Glaive"],
+      "combo": "Skill 1 for poke and slow. Skill 2 for heal and speed. Ultimate to attach to ally.",
+      "tips": "Attach to your carry during teamfights. Use Skill 2 on allies who are kiting."
+    },
+    "valentina": {
+      "role": "mid",
+      "emblem": "Mage",
+      "battleSpell": "Flicker",
+      "items": ["Arcane Boots", "Lightning Truncheon", "Holy Crystal", "Divine Glaive", "Fleeting Time", "Immortality"],
+      "combo": "Use Skill 1 for poke. Skill 2 for sustain. Copy enemy ultimate for maximum value.",
+      "tips": "Copy ultimates based on team needs. Esmeralda, Chou, and Khufra ults are usually strong picks."
+    },
+    "fredrinn": {
+      "role": "jungle",
+      "emblem": "Assassin",
+      "battleSpell": "Retribution",
+      "items": ["Raptor Machete", "Bloodlust Axe", "Blade of Despair", "Endless Battle", "Immortality", "Malefic Roar"],
+      "combo": "Skill 1 for engage, Skill 2 for damage and sustain, Ultimate for burst and armor.",
+      "tips": "Build armor stacks before teamfights. Your ultimate deals more damage with more stacks."
+    },
+    "joy": {
+      "role": "jungle",
+      "emblem": "Assassin",
+      "battleSpell": "Retribution",
+      "items": ["Raptor Machete", "Lightning Truncheon", "Holy Crystal", "Divine Glaive", "Clock of Destiny", "Immortality"],
+      "combo": "Build dashes with Skill 1, use enhanced Skill 2 for burst, Ultimate for AOE.",
+      "tips": "Master the dash rhythm. Use walls and obstacles to extend your dash range."
+    },
+    "zhuxin": {
+      "role": "mid",
+      "emblem": "Mage",
+      "battleSpell": "Flicker",
+      "items": ["Arcane Boots", "Lightning Truncheon", "Holy Crystal", "Divine Glaive", "Fleeting Time", "Immortality"],
+      "combo": "Skill 1 for poke, Skill 2 for zone control, Ultimate for burst and CC.",
+      "tips": "Position your lanterns for maximum zone control. Use Flicker + Ultimate for surprise plays."
+    }
+  }
+}

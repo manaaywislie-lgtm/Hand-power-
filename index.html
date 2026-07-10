@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <meta name="theme-color" content="#0D1117">
+  <meta name="description" content="MLBB Hero Hub - Your ultimate guide for Mobile Legends: Bang Bang heroes, rankings, builds, counters, skins, and news.">
+  <meta name="keywords" content="Mobile Legends, MLBB, heroes, builds, counters, skins, rankings, guide">
+  <meta name="author" content="MLBB Hero Hub">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="MLBB Hero Hub - Your Ultimate Mobile Legends Guide">
+  <meta property="og:description" content="Your ultimate guide for Mobile Legends: Bang Bang">
+  <meta property="og:type" content="website">
+  <title>MLBB Hero Hub - Your Ultimate Mobile Legends Guide</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚔️</text></svg>">
+</head>
+<body data-page="index">
+<nav class="navbar">
+    <div class="navbar-inner container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">⚔️</div>
+        <span>MLBB Hero Hub</span>
+      </a>
+
+      <div class="nav-links">
+          <a href="index.html" class="nav-link">🏠 <span>Home</span></a>
+          <a href="hero.html" class="nav-link">⚔️ <span>Heroes</span></a>
+          <a href="ranking.html" class="nav-link">🏆 <span>Rankings</span></a>
+          <a href="skins.html" class="nav-link">✨ <span>Skins</span></a>
+          <a href="news.html" class="nav-link">📰 <span>News</span></a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="nav-btn" id="theme-toggle" aria-label="Toggle theme">☀️</button>
+        <a href="login.html" class="nav-btn" aria-label="Profile">👤</a>
+        <button class="mobile-menu-btn" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-nav">
+        <a href="index.html" class="mobile-nav-link"><span class="icon">🏠</span><span>Home</span></a>
+        <a href="hero.html" class="mobile-nav-link"><span class="icon">⚔️</span><span>Heroes</span></a>
+        <a href="ranking.html" class="mobile-nav-link"><span class="icon">🏆</span><span>Rankings</span></a>
+        <a href="skins.html" class="mobile-nav-link"><span class="icon">✨</span><span>Skins</span></a>
+        <a href="news.html" class="mobile-nav-link"><span class="icon">📰</span><span>News</span></a>
+        <a href="dashboard.html" class="mobile-nav-link"><span class="icon">📊</span><span>Dashboard</span></a>
+        <a href="counter.html" class="mobile-nav-link"><span class="icon">🎯</span><span>Counters</span></a>
+        <a href="builds.html" class="mobile-nav-link"><span class="icon">🔨</span><span>Builds</span></a>
+        <a href="history.html" class="mobile-nav-link"><span class="icon">📜</span><span>History</span></a>
+        <a href="profile.html" class="mobile-nav-link"><span class="icon">👤</span><span>Profile</span></a>
+        <a href="about.html" class="mobile-nav-link"><span class="icon">ℹ️</span><span>About</span></a>
+  </div>
+
+  <nav class="bottom-nav">
+    <a href="index.html" class="bottom-nav-link"><span class="icon">🏠</span><span>Home</span></a>
+    <a href="hero.html" class="bottom-nav-link"><span class="icon">⚔️</span><span>Heroes</span></a>
+    <a href="ranking.html" class="bottom-nav-link"><span class="icon">🏆</span><span>Rankings</span></a>
+    <a href="skins.html" class="bottom-nav-link"><span class="icon">✨</span><span>Skins</span></a>
+    <a href="news.html" class="bottom-nav-link"><span class="icon">📰</span><span>News</span></a>
+    <a href="dashboard.html" class="bottom-nav-link"><span class="icon">📊</span><span>More</span></a>
+  </nav>
+
+  <main class="page-content">
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+      <div class="hero-content">
+        <div class="hero-badge animate-fade-in-up">
+          <span>🔥</span>
+          <span>Updated for Latest Patch</span>
+        </div>
+        <h1 class="hero-title animate-fade-in-up animate-delay-1">
+          Master Every <span class="highlight">Hero</span>
+        </h1>
+        <p class="hero-subtitle animate-fade-in-up animate-delay-2">
+          Your complete companion for Mobile Legends: Bang Bang. Explore hero guides, builds, counters, rankings, and upcoming skins.
+        </p>
+
+        <div class="search-container animate-fade-in-up animate-delay-3">
+          <form id="search-form">
+            <input type="text" id="hero-search" class="search-input" placeholder="Search heroes by name, role, or lane..." autocomplete="off">
+            <button type="submit" class="search-btn" aria-label="Search">🔍</button>
+          </form>
+          <div id="search-results" style="display: none; position: absolute; top: 100%; left: 0; right: 0; margin-top: 8px; background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-md); max-height: 300px; overflow-y: auto; z-index: 100; box-shadow: var(--shadow-lg);"></div>
+        </div>
+
+        <div class="quick-stats animate-fade-in-up animate-delay-4">
+          <div class="stat-item">
+            <div class="stat-value">120+</div>
+            <div class="stat-label">Heroes</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">6</div>
+            <div class="stat-label">Roles</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">50+</div>
+            <div class="stat-label">Builds</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">24/7</div>
+            <div class="stat-label">Updated</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Heroes -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="icon">⭐</span>
+            Featured Heroes
+          </h2>
+          <a href="hero.html" class="section-link">View All →</a>
+        </div>
+        <div class="hero-grid" id="featured-heroes">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Ranked -->
+    <section class="section" style="background: linear-gradient(180deg, transparent, rgba(59, 130, 246, 0.03));">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="icon">🏆</span>
+            Top Ranked Heroes
+          </h2>
+          <a href="ranking.html" class="section-link">Full Rankings →</a>
+        </div>
+        <div id="top-ranked">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming Skins -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="icon">✨</span>
+            Upcoming Skins
+          </h2>
+          <a href="skins.html" class="section-link">View All →</a>
+        </div>
+        <div class="hero-grid" id="upcoming-skins">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent News -->
+    <section class="section" style="background: linear-gradient(180deg, transparent, rgba(59, 130, 246, 0.03));">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="icon">📰</span>
+            Latest News
+          </h2>
+          <a href="news.html" class="section-link">All News →</a>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px;" id="recent-news">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="icon">🚀</span>
+            Quick Access
+          </h2>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;">
+          <a href="counter.html" class="card" style="text-decoration: none; color: inherit; padding: 24px; text-align: center;">
+            <div style="font-size: 2.5rem; margin-bottom: 12px;">🎯</div>
+            <h3 style="font-size: 1rem; font-weight: 700; margin-bottom: 4px;">Counter Guide</h3>
+            <p style="font-size: 0.8rem; color: var(--text-gray);">Learn who counters who</p>
+          </a>
+          <a href="builds.html" class="card" style="text-decoration: none; color: inherit; padding: 24px; text-align: center;">
+            <div style="font-size: 2.5rem; margin-bottom: 12px;">🔨</div>
+            <h3 style="font-size: 1rem; font-weight: 700; margin-bottom: 4px;">Recommended Builds</h3>
+            <p style="font-size: 0.8rem; color: var(--text-gray);">Best items and emblems</p>
+          </a>
+          <a href="dashboard.html" class="card" style="text-decoration: none; color: inherit; padding: 24px; text-align: center;">
+            <div style="font-size: 2.5rem; margin-bottom: 12px;">📊</div>
+            <h3 style="font-size: 1rem; font-weight: 700; margin-bottom: 4px;">Dashboard</h3>
+            <p style="font-size: 0.8rem; color: var(--text-gray);">Your personal hub</p>
+          </a>
+          <a href="history.html" class="card" style="text-decoration: none; color: inherit; padding: 24px; text-align: center;">
+            <div style="font-size: 2.5rem; margin-bottom: 12px;">📜</div>
+            <h3 style="font-size: 1rem; font-weight: 700; margin-bottom: 4px;">History</h3>
+            <p style="font-size: 0.8rem; color: var(--text-gray);">Recent activity</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"></footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/ranking.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

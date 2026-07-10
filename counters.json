@@ -1,0 +1,104 @@
+{
+  "counters": {
+    "fanny": {
+      "counters": ["khufra", "saber", "chou", "lolita", "diggie"],
+      "counteredBy": ["claude", "wanwan", "beatrix"],
+      "tips": "Fanny is countered by heroes with hard CC and displacement. Khufra's ultimate can stop her cables. Always pick heroes that can interrupt her mobility."
+    },
+    "chou": {
+      "counters": ["fanny", "ling", "lancelot", "hayabusa"],
+      "counteredBy": ["khufra", "lolita", "baxia", "diggie"],
+      "tips": "Chou struggles against tanky heroes with CC. Khufra and Lolita can absorb his burst and lock him down."
+    },
+    "granger": {
+      "counters": ["miya", "layla", "clint", "bruno"],
+      "counteredBy": ["ling", "hayabusa", "lancelot", "chou"],
+      "tips": "Granger is vulnerable to dive assassins. Ling and Hayabusa can eliminate him before he deals damage."
+    },
+    "beatrix": {
+      "counters": ["miya", "layla", "clint", "bruno", "moskov"],
+      "counteredBy": ["chou", "ling", "lancelot", "hayabusa", "karina"],
+      "tips": "Beatrix has no escape. Assassins who can close the gap quickly are her biggest threat."
+    },
+    "kagura": {
+      "counters": ["eudora", "gord", "cyclops", "vexana"],
+      "counteredBy": ["ling", "lancelot", "chou", "hayabusa"],
+      "tips": "Kagura is weak against mobile assassins who can dodge her umbrella. Ling and Lancelot excel at this."
+    },
+    "lolita": {
+      "counters": ["granger", "beatrix", "brody", "melissa", "wanwan"],
+      "counteredBy": ["esmeralda", "yu-zhong", "terizla", "x-borg"],
+      "tips": "Lolita's shield is useless against true damage and magic damage. Esmeralda and Yu Zhong bypass her defenses."
+    },
+    "khufra": {
+      "counters": ["fanny", "ling", "lancelot", "chou"],
+      "counteredBy": ["esmeralda", "lunox", "yu-zhong", "x-borg"],
+      "tips": "Khufra is countered by sustained damage dealers who can outlast his CC. Magic damage also bypasses his physical defense."
+    },
+    "esmeralda": {
+      "counters": ["tigreal", "lolita", "minotaur", "baxia"],
+      "counteredBy": ["karina", "ling", "chou", "lancelot"],
+      "tips": "Esmeralda is slow and lacks mobility. Mobile assassins can kite her easily."
+    },
+    "wanwan": {
+      "counters": ["miya", "layla", "clint", "bruno"],
+      "counteredBy": ["chou", "ling", "lancelot", "saber"],
+      "tips": "Wanwan needs time to proc her passive. Burst damage and dive heroes shut her down before she can activate."
+    },
+    "ling": {
+      "counters": ["granger", "beatrix", "brody", "melissa", "eudora"],
+      "counteredBy": ["khufra", "chou", "lolita", "diggie", "baxia"],
+      "tips": "Ling is countered by heroes who can reveal him or CC him when he lands. Khufra and Chou are excellent picks."
+    },
+    "lancelot": {
+      "counters": ["granger", "beatrix", "brody", "eudora", "gord"],
+      "counteredBy": ["khufra", "chou", "lolita", "saber", "baxia"],
+      "tips": "Lancelot relies on his dashes. Heroes with point-and-click CC like Saber or Khufra can lock him down."
+    },
+    "selena": {
+      "counters": ["eudora", "gord", "cyclops", "vexana", "aurora"],
+      "counteredBy": ["chou", "ling", "lancelot", "hayabusa", "fanny"],
+      "tips": "Selena is immobile after using her skills. Mobile assassins can punish her easily."
+    },
+    "paquito": {
+      "counters": ["ling", "lancelot", "fanny", "hayabusa"],
+      "counteredBy": ["khufra", "lolita", "baxia", "minotaur"],
+      "tips": "Paquito needs to hit combos. Tanky heroes with CC can survive his burst and lock him down."
+    },
+    "yu-zhong": {
+      "counters": ["tigreal", "lolita", "minotaur", "baxia", "hylos"],
+      "counteredBy": ["karina", "ling", "chou", "lancelot", "hayabusa"],
+      "tips": "Yu Zhong is slow and predictable. Mobile heroes can kite him and avoid his ultimate."
+    },
+    "diggie": {
+      "counters": ["chou", "khufra", "lolita", "franco", "minotaur"],
+      "counteredBy": ["ling", "lancelot", "hayabusa", "fanny", "karina"],
+      "tips": "Diggie is extremely squishy. Assassins can eliminate him before he uses his ultimate."
+    },
+    "angela": {
+      "counters": ["chou", "khufra", "franco", "minotaur"],
+      "counteredBy": ["ling", "lancelot", "hayabusa", "fanny", "selena"],
+      "tips": "Angela is vulnerable when not attached. Pick assassins who can burst her before she can ult an ally."
+    },
+    "valentina": {
+      "counters": ["esmeralda", "lunox", "harley", "pharsa", "yve"],
+      "counteredBy": ["chou", "ling", "lancelot", "hayabusa", "fanny"],
+      "tips": "Valentina needs time to scale and copy ultimates. Early game aggression from assassins shuts her down."
+    },
+    "fredrinn": {
+      "counters": ["chou", "ling", "lancelot", "fanny", "hayabusa"],
+      "counteredBy": ["esmeralda", "lunox", "yu-zhong", "x-borg", "terizla"],
+      "tips": "Fredrinn is countered by sustained damage and true damage. Magic damage also bypasses his armor stacking."
+    },
+    "joy": {
+      "counters": ["eudora", "gord", "cyclops", "vexana", "aurora"],
+      "counteredBy": ["khufra", "chou", "lolita", "saber", "diggie"],
+      "tips": "Joy relies on her dashes. Heroes with hard CC and displacement can interrupt her rhythm."
+    },
+    "zhuxin": {
+      "counters": ["ling", "lancelot", "fanny", "hayabusa", "chou"],
+      "counteredBy": ["esmeralda", "yu-zhong", "x-borg", "terizla", "aldous"],
+      "tips": "Zhuxin is countered by heroes who can survive her burst and out-sustain her in prolonged fights."
+    }
+  }
+}

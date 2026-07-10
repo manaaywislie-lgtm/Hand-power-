@@ -1,0 +1,84 @@
+{
+  "news": [
+    {
+      "id": "news-001",
+      "title": "Patch Notes 1.9.20: Major Hero Balance Changes",
+      "tag": "patch",
+      "date": "2026-07-08",
+      "summary": "Significant buffs to Fanny, Chou, and Granger. Nerfs to Lolita and Khufra. New item adjustments for mage heroes.",
+      "content": "This patch brings major balance changes to the meta. Fanny receives a damage buff on her second skill, while Chou's ultimate cooldown is reduced. Lolita's shield duration is slightly nerfed to create more counterplay opportunities."
+    },
+    {
+      "id": "news-002",
+      "title": "M5 World Championship: Grand Finals Recap",
+      "tag": "esports",
+      "date": "2026-07-05",
+      "summary": "ONIC Esports claims the M5 World Championship title in a stunning 4-2 victory over Blacklist International.",
+      "content": "The M5 World Championship concluded with ONIC Esports lifting the trophy. The final series showcased incredible plays from both teams, with ONIC's jungler earning MVP honors."
+    },
+    {
+      "id": "news-003",
+      "title": "New Hero Preview: Celestia - The Star Forger",
+      "tag": "announcement",
+      "date": "2026-07-03",
+      "summary": "A new mage hero Celestia is coming to the Land of Dawn. She forges stars into powerful weapons of destruction.",
+      "content": "Celestia brings a unique mechanic of star forging to the game. Her abilities allow her to create temporary weapons that enhance her basic attacks and skills."
+    },
+    {
+      "id": "news-004",
+      "title": "Summer Festival Event: Free Legendary Skin",
+      "tag": "event",
+      "date": "2026-07-01",
+      "summary": "Participate in the Summer Festival event to earn a free legendary skin and exclusive rewards.",
+      "content": "The Summer Festival event runs from July 1-31. Complete daily missions to collect festival tokens and redeem them for a free legendary skin of your choice."
+    },
+    {
+      "id": "news-005",
+      "title": "Patch Notes 1.9.18: New Ranked Season Begins",
+      "tag": "patch",
+      "date": "2026-06-25",
+      "summary": "Season 32 ranked reset with new rewards. Mythic tier now requires 600 points instead of 500.",
+      "content": "Season 32 brings a fresh start for all ranked players. The Mythic tier entry requirement has been increased to promote higher skill gameplay."
+    },
+    {
+      "id": "news-006",
+      "title": "MPL Season 15: Regular Season Standings",
+      "tag": "esports",
+      "date": "2026-06-20",
+      "summary": "RRQ Hoshi leads the MPL ID Season 15 standings with an impressive 12-2 record.",
+      "content": "The MPL regular season is heating up with RRQ Hoshi dominating the Indonesian league. Other regions show tight competition."
+    },
+    {
+      "id": "news-007",
+      "title": "New Battle Spell: Phantom Step",
+      "tag": "announcement",
+      "date": "2026-06-15",
+      "summary": "A new battle spell Phantom Step allows heroes to dash through walls with a short cooldown.",
+      "content": "Phantom Step adds a new dimension to mobility. This battle spell allows a short dash that can pass through terrain, opening up new strategic possibilities."
+    },
+    {
+      "id": "news-008",
+      "title": "Collaboration Event: MLBB x Anime Legends",
+      "tag": "event",
+      "date": "2026-06-10",
+      "summary": "Mobile Legends partners with popular anime for exclusive crossover skins and events.",
+      "content": "The collaboration brings anime-inspired skins for Chou, Kagura, and Ling. Special game modes and events will run throughout the collaboration period."
+    },
+    {
+      "id": "news-009",
+      "title": "Patch Notes 1.9.15: Jungle Rework",
+      "tag": "patch",
+      "date": "2026-06-05",
+      "summary": "Major jungle rework changes camp spawn times and jungle item effects. Retribution now has new bonuses.",
+      "content": "The jungle has been reworked to create more dynamic early game. Jungle camps now spawn faster, and retribution upgrades provide new strategic choices."
+    },
+    {
+      "id": "news-010",
+      "title": "Hero Revamp: Zilong Complete Rework",
+      "tag": "announcement",
+      "date": "2026-06-01",
+      "summary": "Zilong receives a complete rework with new skills and a fresh visual design.",
+      "content": "The Dragon Warrior returns with a complete overhaul. His new kit focuses on sustained combat with dragon-themed abilities."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <meta name="theme-color" content="#0D1117">
+  <meta name="description" content="MLBB Hero Hub - Your ultimate guide for Mobile Legends: Bang Bang heroes, rankings, builds, counters, skins, and news.">
+  <meta name="keywords" content="Mobile Legends, MLBB, heroes, builds, counters, skins, rankings, guide">
+  <meta name="author" content="MLBB Hero Hub">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Heroes - MLBB Hero Hub">
+  <meta property="og:description" content="Your ultimate guide for Mobile Legends: Bang Bang">
+  <meta property="og:type" content="website">
+  <title>Heroes - MLBB Hero Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚔️</text></svg>">
+</head>
+<body data-page="hero"><nav class="navbar">
+    <div class="navbar-inner container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">⚔️</div>
+        <span>MLBB Hero Hub</span>
+      </a>
+
+      <div class="nav-links">
+          <a href="index.html" class="nav-link">🏠 <span>Home</span></a>
+          <a href="hero.html" class="nav-link">⚔️ <span>Heroes</span></a>
+          <a href="ranking.html" class="nav-link">🏆 <span>Rankings</span></a>
+          <a href="skins.html" class="nav-link">✨ <span>Skins</span></a>
+          <a href="news.html" class="nav-link">📰 <span>News</span></a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="nav-btn" id="theme-toggle" aria-label="Toggle theme">☀️</button>
+        <a href="login.html" class="nav-btn" aria-label="Profile">👤</a>
+        <button class="mobile-menu-btn" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-nav">
+        <a href="index.html" class="mobile-nav-link"><span class="icon">🏠</span><span>Home</span></a>
+        <a href="hero.html" class="mobile-nav-link"><span class="icon">⚔️</span><span>Heroes</span></a>
+        <a href="ranking.html" class="mobile-nav-link"><span class="icon">🏆</span><span>Rankings</span></a>
+        <a href="skins.html" class="mobile-nav-link"><span class="icon">✨</span><span>Skins</span></a>
+        <a href="news.html" class="mobile-nav-link"><span class="icon">📰</span><span>News</span></a>
+        <a href="dashboard.html" class="mobile-nav-link"><span class="icon">📊</span><span>Dashboard</span></a>
+        <a href="counter.html" class="mobile-nav-link"><span class="icon">🎯</span><span>Counters</span></a>
+        <a href="builds.html" class="mobile-nav-link"><span class="icon">🔨</span><span>Builds</span></a>
+        <a href="history.html" class="mobile-nav-link"><span class="icon">📜</span><span>History</span></a>
+        <a href="profile.html" class="mobile-nav-link"><span class="icon">👤</span><span>Profile</span></a>
+        <a href="about.html" class="mobile-nav-link"><span class="icon">ℹ️</span><span>About</span></a>
+  </div>
+
+  <nav class="bottom-nav">
+    <a href="index.html" class="bottom-nav-link"><span class="icon">🏠</span><span>Home</span></a>
+    <a href="hero.html" class="bottom-nav-link"><span class="icon">⚔️</span><span>Heroes</span></a>
+    <a href="ranking.html" class="bottom-nav-link"><span class="icon">🏆</span><span>Rankings</span></a>
+    <a href="skins.html" class="bottom-nav-link"><span class="icon">✨</span><span>Skins</span></a>
+    <a href="news.html" class="bottom-nav-link"><span class="icon">📰</span><span>News</span></a>
+    <a href="dashboard.html" class="bottom-nav-link"><span class="icon">📊</span><span>More</span></a>
+  </nav>
+
+  <main class="page-content">
+    <section class="hero-banner" style="padding-bottom: 40px;">
+      <div class="hero-content">
+        <h1 class="hero-title" style="font-size: 1.8rem;" id="page-title">Hero Database</h1>
+        <p class="hero-subtitle">Browse all heroes by role, lane, or search by name.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <!-- Search -->
+        <div class="search-container" style="margin-bottom: 24px;">
+          <form id="search-form">
+            <input type="text" id="hero-search" class="search-input" placeholder="Search heroes..." autocomplete="off">
+            <button type="submit" class="search-btn" aria-label="Search">🔍</button>
+          </form>
+          <div id="search-results" style="display: none; position: absolute; top: 100%; left: 0; right: 0; margin-top: 8px; background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-md); max-height: 300px; overflow-y: auto; z-index: 100; box-shadow: var(--shadow-lg);"></div>
+        </div>
+
+        <!-- Role Filters -->
+        <div class="role-tabs" id="role-filters">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Hero Grid -->
+        <div class="hero-grid" id="hero-database">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="hero-detail-content" style="display: none;">
+    <!-- Hero detail view populated by JS -->
+  </div>
+  <footer class="footer"></footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/ranking.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
